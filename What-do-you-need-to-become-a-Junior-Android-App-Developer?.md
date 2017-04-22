@@ -24,7 +24,7 @@ Welcome to the Android Development Learning wiki!
     * Deserialization 
 
 
-**Understand the Activity Lifecycle **
+**Understand the Activity Lifecycle**
 
 **Main components of Android**
 
