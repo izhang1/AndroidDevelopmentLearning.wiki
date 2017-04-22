@@ -1,7 +1,7 @@
 Welcome to the Android Development Learning wiki!
 
 <strong> What is this for? </strong>
-<p> This is going to be a general introduction for anyone who wants to do Android or want to get the necessary skills to become a Android developer. Specifically we are aiming for a Junior Android Developer, someone who has the base knowledge of Android and can make an impact immediately. </p>
+<p> This is going to be a general introduction for anyone who wants to do Android or want to get the necessary skills to become a Android developer. Specifically we are aiming for a Junior Android Developer, someone who has the base knowledge of Android and can make an impact immediately. This is also a response to a thread posted on reddit posing the question, "[What are the thing that every Junior Android Developer should know about? ]"(https://www.reddit.com/r/androiddev/comments/66obt0/what_are_the_thing_that_every_junior_android)</p>
 
 **Sections:**
 1. Understand the Activity Lifecycle
