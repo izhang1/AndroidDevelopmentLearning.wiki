@@ -22,3 +22,16 @@ Welcome to the Android Development Learning wiki!
 6. Makes Simple Web Requests
     * Http
     * Deserialization 
+
+
+**Understand the Activity Lifecycle **
+
+**Main components of Android**
+
+**Basic Knowledge of GIT**
+
+**Design Patterns of Java**
+
+**Options for Persistent Java**
+
+**Makes Simple Web Requests**
