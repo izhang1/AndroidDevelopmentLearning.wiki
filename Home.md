@@ -5,8 +5,8 @@ Welcome to the Android Development Learning wiki!
 
 
 **Sections:**
-1. Understand the Activity Lifecycle
-2. Knowledge of the Main Components and what they are for
+1. <a href="https://github.com/izhang1/AndroidDevelopmentLearning/wiki/Understand-the-Activity-Lifecycle">Understand the Activity Lifecycle</a> 
+2. <a href="https://github.com/izhang1/AndroidDevelopmentLearning/wiki/Main-Components-of-Android">Knowledge of the Main Components and what they are for</a>
     * Activities
     * Services
     * Content Providers
