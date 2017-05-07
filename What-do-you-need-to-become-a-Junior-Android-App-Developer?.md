@@ -105,72 +105,14 @@ Fragment Lifecycle
         * Subclass of Service that uses a worker thread to handle all of the start requests, one at a time. Best option if you don’t require your service to handle multiple requests simultaneously. 
         * public class HelloIntentService extends IntentService {
 
-
-  
-/**
-   * A constructor is required, and must call the super 
-IntentService(String)
-
-   * constructor with a name for the worker thread.
-   */
-
-  
-public HelloIntentService() {
-
-      
-super("HelloIntentService");
-
-  
-}
-
-
-  
-/**
-   * The IntentService calls this method from the default worker thread with
-   * the intent that started the service. When this method returns, IntentService
-   * stops the service, as appropriate.
-   */
-
-  
-@Override
-
-  
-protected void onHandleIntent(Intent intent) {
-
-      
-// Normally we would do some work here, like download a file.
-
-      
-// For our sample, we just sleep for 5 seconds.
-
-      
-try {
-
-          
-Thread.sleep(5000);
-
-      
-} catch (InterruptedException e) {
-
-          
-// Restore interrupt status.
-
-          
-Thread.currentThread().interrupt();
-
-      
-}
-
-  
-}
-}
     * Starting a service
         * Intent intent = new Intent(this, HelloService.class);
         * startService(intent)
         *  
 * Broadcast Receivers
     * Broadcast receivers respond to messages from other applications or from the system itself. These are known as intents or events. 
-    * 
+    * These are receivers that are going to respond to actions, such as when the system boots up or when the system receives a message. You can initialize receivers to start something when this happens. For example, when an SMS is received, you can create a notification to notify the user.
+
 * Content Providers 
     * https://developer.android.com/guide/topics/providers/content-provider-basics.html
     * Access to a central repository of data. Content providers are primarily used by other applications, which accesses this provider using a provider client object. 
